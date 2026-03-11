@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>simple website</title>
+    <style>
+         body{
+            font-family: Arial;
+            margin: 0;
+         }
+        .header{
+            background-color: lightblue;
+            padding: 20px;
+            text-align: center;
+        }
+         .nav{
+            background-color: white;
+            padding: 10px;
+            text-align: center;}
+             .nav a{
+            color: rgb(9, 99, 202);
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+            padding: 8px 12px;}
+         .nav a:hover{
+            background-color: orange;
+            color: black;
+            border-radius: 5px;}
+           .footer{
+            background-color: lightgray;
+            text-align: center;
+            padding: 15px;
+        }
+         /**login-box**/
+        .login-box{
+            width:300px;
+            margin:30px auto;
+            padding:20px;
+            border:2px solid gray;
+            text-align: center;
+        }
+        .login-box input{
+            width: 90%;
+            padding:8px;
+            margin:8px 0;
+        }
+       .login-box button{
+        padding:8px 15px;
+        background-color: lightblue;
+        border:none;
+        cursor: pointer;
+       } 
+       .login-box button{
+        background-color: orange;
+       }
+        .content{
+            padding: 10px;
+            margin: 10px;
+            border: 1px solid gray; }
+    </style>
+</head>
+<body>
+    <!--Header-->
+    <div class="header">
+    <h1>Annamacharya university</h1>
+    </div>
+    <!--Nav-->
+    <div class="nav">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact us</a>
+    </div>
+    <div class="content">
+    <h2>Welcome to my website</h2>
+    <p>This is a simple website layout created using html and css</p>
+    </div>
+    <!--login box-->
+    <div class="content">
+        <h3>student Login</h3>
+    <form>
+        <label>Registration number</label><br>
+        <input type="text" placeholder="Enter registration number">
+        <button type="submit" >submit</button><br>
+        <label>Password</label><br>
+        <input type="password" placeholder="Enter your password">
+        <button type="submit">Login</button>
+    </form>
+    </div>
+    <!--footer-->
+    <div class="footer">
+        <p> &copy; 2026 my website</p>
+    </div>
+</body>
+</html>
